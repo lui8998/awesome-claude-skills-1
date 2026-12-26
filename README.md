@@ -166,6 +166,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [Domain Name Brainstormer](./domain-name-brainstormer/) - Generates creative domain name ideas and checks availability across multiple TLDs including .com, .io, .dev, and .ai extensions.
 - [Internal Comms](./internal-comms/) - Helps write internal communications including 3P updates, company newsletters, FAQs, status reports, and project updates using company-specific formats.
 - [Lead Research Assistant](./lead-research-assistant/) - Identifies and qualifies high-quality leads by analyzing your product, searching for target companies, and providing actionable outreach strategies.
+- [orbid-cross-border-legal-kit](https://github.com/orbidlegal/cross-border-legal-playbooks) - Cross-border B2B contract starter templates (20 bilingual EN/ZH kits), 20 primary-source statutory red-line checklists across 8 jurisdictions (SG, DE, TH, VN, MY, ID, PH, US), the 2026 Cross-Border Legal Benchmark, and a zero-dependency Node.js stdio MCP server. Planning reference only, not legal advice; MIT licensed. *By [@orbidlegal](https://github.com/orbidlegal)*
 
 ### Communication & Writing
 
